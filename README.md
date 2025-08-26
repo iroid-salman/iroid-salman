@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Salman 👋
 
-<!--
-**iroid-salman/iroid-salman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Team Leader at [iROID Solutions](https://www.iroidsolutions.com/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I Use
+
+Node.js · Laravel · React · Next.js · MySQL · MongoDB · PostgreSQL · AWS · DigitalOcean · Linux · Nginx · Ubuntu
+
+---
+
+### 👨‍💻 About Me
+
+- Full Stack Developer
+- Backend & Cloud Enthusiast
+- Team Mentor & Builder
+- Always learning & sharing
+
+---
+
+### 📫 Contact
+
+[Email](mailto:contact@iroidsolutions.com) · [LinkedIn](https://www.linkedin.com/in/iroid-salman/) · [Portfolio](https://iroidsolutions.com/)
+
+---
+
+> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
